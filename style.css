@@ -1,0 +1,83 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:radial-gradient(circle at top, #1a1a1a, #000);
+font-family:'Playfair Display', serif;
+color:#e8ddc7;
+overflow:hidden;
+}
+
+/* estrelas */
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:url('https://www.transparenttextures.com/patterns/stardust.png');
+opacity:0.25;
+z-index:-2;
+}
+
+/* névoa */
+.fog{
+position:fixed;
+width:100%;
+height:100%;
+background:radial-gradient(circle, rgba(255,255,255,0.05), transparent 60%);
+animation:moveFog 20s infinite alternate;
+z-index:-1;
+}
+
+@keyframes moveFog{
+from{transform:scale(1);}
+to{transform:scale(1.2);}
+}
+
+/* livro */
+.book{
+width:90%;
+max-width:850px;
+padding:60px;
+background:rgba(20,15,10,0.75);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:18px;
+box-shadow:0 0 80px rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+text-align:center;
+}
+
+/* título */
+h1{
+font-family:'Cinzel', serif;
+font-size:30px;
+color:#f3d6a4;
+margin-bottom:30px;
+}
+
+/* texto */
+#text{
+font-size:22px;
+line-height:1.9;
+white-space:pre-line;
+min-height:220px;
+}
+
+/* botões */
+button{
+margin:15px 10px 0;
+padding:12px 22px;
+border:none;
+border-radius:8px;
+background:#b08d57;
+color:#fff;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#caa86c;
+}
